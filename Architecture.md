@@ -132,7 +132,7 @@ If a change would violate the rule, it usually means the logic belongs in a feat
 ```
 click ✦
   └─ openToneMenu()                       ui/composer/menu
-       └─ { tone, instruction }
+       └─ { voice, tone, instruction }     (defaults: platform voice + platform tone)
   └─ adapter.readPost() | readConversation() | readNoteRecipient()   integrations
        └─ { author, text } | { name, headline }
   └─ readCommentBeingRepliedTo()          integrations/adapter
@@ -184,7 +184,8 @@ Settings {
   brand              // positioning, pillars, proof, POV, offer, goals, forbidden
   personas[]         // voice rules, samples, preferred length, cap
   personaSeedVersion // one-time seeding generation for the built-in voices
-  platformPersona    // per-network override
+  platformPersona    // per-network voice override
+  platformTone       // per-network tone override
   defaults           // angle, tone, reply length, standing instruction
   outputMode         // review | insert | auto (+ per-platform)
   autoSubmit         // enabled, delay range, confirm

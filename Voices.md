@@ -33,9 +33,10 @@ The brand layer is shared by every voice. The voice layer never overrides facts,
 still apply: no invented statistics, clients or first-person experiences, no cliché openers, no AI
 tells.
 
-Selection is manual: pick the voice in the panel, in the inline ✦ menu's persona setting, or set a
-per-platform default under **Settings → Defaults → Voice per platform**. There is no automatic
-routing by topic; a wrong automatic choice is worse than one click.
+Selection is manual: pick the voice in the panel, in the inline ✦ menu, or set a per-platform
+default under **Settings → Defaults → Voice and tone per platform**. The same page sets a default
+tone per platform, and the inline menu lets you override both voice and tone for a single reply.
+There is no automatic routing by topic; a wrong automatic choice is worse than one click.
 
 ## Global banned phrases
 
